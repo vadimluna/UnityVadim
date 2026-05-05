@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ceadaa6237190504d9c416a3f2cc2b8e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - prefabPremio: {fileID: 1986765467534236760, guid: 5215d267bf4623540b2f34ba7c3ea9e9, type: 3}
+  - prefabObstaculoL: {fileID: 6700801146825622739, guid: 71046cb2799a112429be67bd3561e8fb, type: 3}
+  - prefabTrampa: {fileID: 8669355668046829758, guid: bc7f19377b8d1324f99bdfaaea98bbee, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
